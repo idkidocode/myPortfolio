@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 </head>
 <body>
     <header class="header">
@@ -14,27 +14,29 @@
         <a href="#about">About Me</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Socials</a>
-        <button onclick="contactClicked()" href="#contact" class="contact-btn">Email Me</button>
+        <button onclick="contactClicked()" class="contact-btn">Email Me</button>
     </header>
 
-    <div class="aboutme" id="about">
-        <div class="aboutme-text">
-            <h1>Hi, im <br><span>Coney</span></h1>
-            <p>Im a software engineer with experience in c base languages, web development and python</p>
+    <main>
+        <div class="aboutme" id="about">
+            <div class="aboutme-text">
+                <h1>Hi, im <br><span>Coney</span></h1>
+                <p>Im a software engineer with experience in c base languages, web development and python</p>
+            </div>
+            <img class="pfp" src="assets/ConePFP.png" alt="My Profile Picture">
         </div>
-        <img class="pfp" src="assets/ConePFP.png" alt="My Profile Picture">
-    </div>
 
-    <div class="projects" id="projects"></div>
+        <div class="projects" id="projects"></div>
 
-    <div class="contact" id="contact">
-        <h2>Contact Me</h2>
-        <div class="contact-links">
-            <a href="https://github.com/idkidocode" target="_blank">GitHub</a>
-            <a href="https://www.instagram.com/markniman_/" target="_blank">Instagram</a>
-            <a href="https://www.youtube.com/@Coney-yeep" target="_blank">Youtube</a>
-            <a href="mailto:lucasengert@outlook.com">Email</a>
+        <div class="contact" id="contact">
+            <h2>Contact Me</h2>
+            <div class="contact-links">
+                <a href="https://github.com/idkidocode" target="_blank">GitHub</a>
+                <a href="https://www.instagram.com/markniman_/" target="_blank">Instagram</a>
+                <a href="https://www.youtube.com/@Coney-yeep" target="_blank">Youtube</a>
+                <a href="mailto:lucasengert@outlook.com">Email</a>
+            </div>
         </div>
-    </div>
+    </main>
 </body>
 </html>

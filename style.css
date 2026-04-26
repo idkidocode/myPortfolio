@@ -39,6 +39,7 @@ body {
     top: 0;
     height: 30;
     display: flex;
+    z-index: 1000;
 }
 
 .header a {
@@ -62,6 +63,7 @@ body {
     right: 10px;
     cursor: pointer;
     transition: 0.1s ease-in-out;
+    color: var(--text-color);
 }
 
 .contact-btn:hover {
@@ -72,35 +74,40 @@ body {
     transform: scale(1.1);
 }
 
-.aboutme {
+main {
     padding-top: 60px;
+    width: 100%;
+}
+
+.aboutme {
     display: flex;
-    flex-direction: row; /* h1/p block and img side by side */
+    flex-direction: row;
     justify-content: center;
     align-items: center;
     margin: 100px;
     gap: 20px;
+    min-height: 80vh;
 }
 
 .aboutme-text {
     display: flex;
-    flex-direction: column; /* stacks h1 and p vertically */
-}
-
-.aboutme img {
-    width: 200px;
-    height: 200px;
-    image-rendering: pixelated;
-    image-rendering: smooth;
-    margin: 20px;
-    border-radius: 50px;
+    flex-direction: column;
 }
 
 .aboutme-text p {
     max-width: 150px;
 }
 
-p{
+.aboutme img {
+    width: 200px;
+    height: 200px;
+    image-rendering: smooth;
+    margin: 20px;
+    border-radius: 50px;
+    image-rendering: pixelated;
+}
+
+p {
     font-size: 60%;
 }
 
@@ -110,6 +117,7 @@ p{
     gap: 20px;
     justify-content: center;
     padding: 60px 100px;
+    min-height: 80vh;
 }
 
 .project-card {
@@ -160,26 +168,6 @@ p{
 
 .project-card-footer a:hover {
     transform: scale(1.05);
-}
-
-.aboutme {
-    padding-top: 60px;
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-    margin: 100px;
-    gap: 20px;
-    min-height: 80vh; /* fills most of the screen */
-}
-
-.projects {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    justify-content: center;
-    padding: 60px 100px;
-    min-height: 80vh; /* fills most of the screen */
 }
 
 .contact {
